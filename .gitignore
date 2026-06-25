@@ -1,0 +1,42 @@
+# Python virtual environments
+env/
+.venv/
+venv/
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Logs
+*.log
+
+# Test / coverage
+.pytest_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# Type checking / tooling
+.mypy_cache/
+.pyre/
+.ruff_cache/
+
+# Streamlit
+.streamlit/
+
+# FastAPI/uvicorn
+*.pid
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+
